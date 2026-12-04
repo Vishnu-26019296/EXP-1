@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:Vishnu S** |  | **Reg. No.:26019296** |  |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
@@ -16,11 +16,11 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 | S. No. | Component | Range / Rating | Quantity |
 |:---:|:---:|:---:|:---:|
-| 1 | Resistor | 1 kΩ | 3 |
-| 2 | DC Voltmeter | 0–30 V | 3 |
-| 3 | DC Ammeter | 0–0.2 A | 3 |
+| 1 | Resistor | 30Ω,50Ω,100Ω | 3 |
+| 2 | DC Voltmeter | 0–100 V | 3 |
+| 3 | DC Ammeter | 0–1 A | 3 |
 | 4 | Breadboard | — | 1 |
-| 5 | Regulated Power Supply (RPS) | 0–30 V | 1 |
+| 5 | Regulated Power Supply (RPS) | 0–100 V | 1 |
 | 6 | Connecting wires | As required | As required |
 | 7 | Simulation software | Proteus Design Suite | 1 |
 
@@ -54,13 +54,13 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-*[ Insert the KVL circuit diagram here ]*
+<img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/6c37ea09-3859-42d4-be7e-cf088d662711" />
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-*[ Insert the KCL circuit diagram here ]*
+<img width="960" height="540" alt="Screenshot 2026-10-10 101911" src="https://github.com/user-attachments/assets/03f8c8d9-be28-4a83-8a77-1ea19525e2c0" />
 
 **Figure 2:** KCL verification circuit
 
