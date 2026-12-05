@@ -54,14 +54,13 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-<img width="1599" height="882" alt="1234" src="https://github.com/user-attachments/assets/c3301e28-89ec-4cb9-af7a-7a65fefedbad" />
-
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 191603" src="https://github.com/user-attachments/assets/b764974c-f1f9-414b-b74d-c746cb595f79" />
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-
+<img width="1600" height="912" alt="b" src="https://github.com/user-attachments/assets/2ed938ae-5df8-48c2-acad-545b19dd75f4" />
 
 **Figure 2:** KCL verification circuit
 
@@ -88,8 +87,8 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 | S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
+| Theoritical | 100 | 16.67 | 27.78 | 55.56 | 100 |
+| Practical | 100 | 16.6 | 27.7 | 55.5 | 100 |
 
 ### B. KCL – Current measurements
 
@@ -106,7 +105,7 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-*[ Paste the KVL calculation screenshot here ]*
+<img width="1352" height="1600" alt="a" src="https://github.com/user-attachments/assets/71c85289-63e1-46ea-ba90-4b1747b3e2b1" />
 
 **Figure 5:** KVL calculation
 
@@ -116,7 +115,9 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-*[ Paste the KCL calculation screenshot here ]*
+<img width="1080" height="1381" alt="1234567" src="https://github.com/user-attachments/assets/ff6eb1f3-6787-4b72-8cd2-ae3178b01dc4" />
+
+<img width="1080" height="1415" alt="098765" src="https://github.com/user-attachments/assets/ef2059bf-a5f4-4e39-af15-7f228af51e4c" />
 
 **Figure 6:** KCL calculation
 
