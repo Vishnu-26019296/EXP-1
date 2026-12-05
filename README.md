@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:Vishnu S** |  | **Reg. No.:26019296** |  |
+| **Name:** | Vishnu S | **Reg. No.:** | 26019296 |
 |---|---|---|---|
-| **Date:05/12/2026** | | **Batch / Section:26ODJ102** | |
+| **Date:** | 05/12/2026 | **Batch / Section:** | 26ODJ102 |
 
 ---
 
